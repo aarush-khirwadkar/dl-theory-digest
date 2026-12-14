@@ -1,0 +1,739 @@
+[
+    {
+        "id": "http://arxiv.org/abs/2612.19030v1",
+        "title": "EigenMark : Robust and Undetectable Image Watermarking",
+        "authors": [
+            "Syamantak Kumar",
+            "Brian Jiang",
+            "Noah Golowich",
+            "Purnamrita Sarkar"
+        ],
+        "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion.\n  Motivated by the observation that different edits affect different latent directions, we analyze how editing perturbations propagate through diffusion inversion. Under a Gaussian data model, we show that inversion can attenuate perturbations along directions with large data variance. Drawing on high-dimensional covariance estimation, we learn stable subspaces from latent recovery errors by exploiting covariance structure in the Fourier basis. Building on Gunn, Zhao, and Song (ICLR, 2025), we embed pseudorandom codewords in the learned orthonormal subspace. Under an anisotropic Gaussian recovery-error model, we establish a regime in which restricting the code to low-variance coordinates yields asymptotically perfect detection, whereas the full-dimensional detector has no asymptotic power beyond its false-positive rate. Our construction preserves the marginal generation distribution and inherits computational undetectability under the PRC security assumptions.\n  EigenMark demonstrates substantial improvements in robustness over existing watermarking algorithms without compromising image quality. Across 16 edits, mean detection improves over the full-dimensional PRC watermark of Gunn et al. from 66.6% to 95.0% on MS-COCO and from 67.3% to 96.3% on Stable Diffusion Prompts.",
+        "published": "2026-12-11T18:59:06+00:00",
+        "url": "https://arxiv.org/pdf/2612.19030v1",
+        "tags": [
+            "generative models",
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.19018v1",
+        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+        "authors": [
+            "Jo\u00e3o Viterbo Vieira",
+            "Jos\u00e9 P. Carvalho",
+            "A. Pedro Aguiar"
+        ],
+        "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+        "published": "2026-12-11T18:56:09+00:00",
+        "url": "https://arxiv.org/pdf/2612.19018v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.19005v1",
+        "title": "A Rank-Based Diagonal-Off-Diagonal Test of Independence for Continuous Random Variables",
+        "authors": [
+            "Sergio Luis Mercado Londo\u00f1o",
+            "Christian E. Galarza"
+        ],
+        "summary": "We propose a rank-based test of independence for two continuous random variables using a diagonal-off-diagonal contrast. At each pivot observation, the statistic compares an opposite-quadrant frequency from the original paired sample with a weighted benchmark constructed from off-diagonal marginal recombinations. An exact combinatorial identity links this benchmark to the product of four leave-one-out marginal counts. This identity, combined with a rank sweep using a binary indexed tree, permits exact evaluation in $O(n\\log n)$ time and $O(n)$ memory. We derive finite-sample bounds and the exact null mean $\u03bc_n$, establish invariance under strictly monotone marginal transformations and coordinate reflections, and identify the associated copula functional $S(C)$. Under independence, $90\\sqrt{n}(S_n-\u03bc_n)$ converges in distribution to $N(0,1)$, while permutation calibration provides finite-sample validity. Monte Carlo results support the asymptotic approximation and the first-order empirical-copula representation. They also compare the proposed test with ten established procedures and seven modern benchmarks (canonical raw-data distance covariance and six rank-scale procedures) across linear, hidden nonlinear, and visible nonlinear dependence structures. The proposed test performs particularly well for several symmetric and hidden nonlinear alternatives, although no method is uniformly best. A breast-cancer gene-expression application illustrates its use as an unsigned screen for pairwise dependence. Both the asymptotic and exact-permutation tests are consistent against every fixed alternative satisfying $S(C)\\neq 1/36$. An explicit dependent copula with $S(C)=1/36$ shows that this functional does not characterize independence; hence the consistency theorem does not extend to the unrestricted copula class through population separation alone.",
+        "published": "2026-12-11T18:53:34+00:00",
+        "url": "https://arxiv.org/pdf/2612.19005v1",
+        "tags": [
+            "approximation"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18998v1",
+        "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
+        "authors": [
+            "Lidiia Shchichko",
+            "Satyaveer S. Chauhan",
+            "Erick Delage",
+            "Roussos Dimitrakopoulos"
+        ],
+        "summary": "We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous recourse. Rather than fitting the recourse value at sampled decisions, a graph neural network predicts either a score for each first-stage variable or a (possibly infeasible) solution. The framework then obtains a decision by optimizing a surrogate objective with these scores over the original first-stage feasible set (score-based policy) or by projecting the solution onto that set (direct policy); for binary variables, both reduce to a linear objective over the original first-stage variables and constraints. The policies are trained with an objective-based loss, which requires no labels, or with an imitation-based loss. Each 2SP instance is represented using a bipartite graph whose size does not depend on the number of scenarios. On stochastic capacitated facility-location and mine-planning instances with up to 25 times more first-stage variables and 50 times more scenarios than in training, both versions in general outperform the best variant of Benders decomposition, the expected-value problem, and an amortized extension of Neur2SP, a state of the art machine learning method. In particular, the score-based policy trained with the objective-based loss is 1005 (facility location) and 123 (mine planning) times faster than Benders decomposition; its decisions are within 0.2% of it on facility location, against 3.4% for the expected-value solution, and have the smallest average shortfall on mine planning: 8.1%, against 14.5% for the expected-value solution and 22.6% for Neur2SP, which are also 166 and 52 times slower, respectively.",
+        "published": "2026-12-11T18:48:56+00:00",
+        "url": "https://arxiv.org/pdf/2612.18998v1",
+        "tags": [
+            "generative models"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18971v1",
+        "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
+        "authors": [
+            "Ayan Kumar Dutta",
+            "Ketan Rajawat"
+        ],
+        "summary": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in the full parameter space can require many evaluations. To address this issue, we put forth two surrogate-based stochastic subspace descent algorithms, SSD-STORM and SSD-AdaSTORM, that combine local learning in random subspaces with recursive variance reduction. A key ingredient is the construction of a common surrogate around two successive iterates, which provides the coupled gradient estimates required by the momentum update. Under smoothness and surrogate-gradient assumptions, we establish iteration complexities of $\\tilde{\\mathcal{O}}(\u03b1/\u03b5^2+\u03b1\u03c3/\u03b5^3)$ and $\\mathcal{O}(\u03b1/\u03b5^3)$, respectively, for obtaining $\\mathbb{E}\\|\\nabla f(\\hat{\\mathbf{x}})\\|\\leq\u03b5$, where $\u03b1=d/\\ell$ is the ratio of the ambient dimension to the sampled-subspace dimension and $\u03c3^2$ is the reduced-gradient variance parameter. The adaptive variant does not require bounded gradients or prior knowledge of the smoothness and variance constants. Numerical experiments on synthetic and real-world benchmarks demonstrate improved target attainment and simulator-evaluation efficiency over the considered baselines.",
+        "published": "2026-12-11T18:32:33+00:00",
+        "url": "https://arxiv.org/pdf/2612.18971v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18959v1",
+        "title": "Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting",
+        "authors": [
+            "Rui Wang"
+        ],
+        "summary": "Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $\u03b3$, the density-power exponent $\u03b1\\in[0,1]$ spanning maximum mean discrepancy ($\u03b1=0$) to smoothed Kullback-Leibler divergence ($\u03b1=1$), and the field evaluation law. Forward and reverse Stein identities show that raw-sample evaluation folds an order-$k^\\ast$ hidden mismatch into a degree-at-most-one field of size $\u03c3^{-2\\lfloor k^\\ast/2\\rfloor}$, whereas noise injection yields exact Wasserstein gradient flows for every $\u03b1$. Exact Gaussian and asymptotic Laplacian weight-collapse laws impose a $d^{-\\lfloor k^\\ast/2\\rfloor}$ fixed-state local-SNR barrier across exponents, horizons, subspaces, and multi-step averages, while aligned encoders can reduce this order via Hermite projection. The squared Wasserstein error $W_2^2$ of coupled regression scales between $\u03b3^4$ and $\u03b3^2$, and restart sampling stabilizes errors when step gains contract. These results motivate Wiener Bregman-Stein (WBS) transport. Matched neural benchmarks across all five paradigms (2D, high-dimensional hidden structure, and $16\\times16$ digits) verify horizon, encoder-collapse, and restart predictions. On CIFAR-10, the calibrated feature-space update reaches one-step FID 18.3 at $\u03b1=1$, compared with 28.9 for legacy drifting in a separate campaign; a matched control shows a precision-recall trade-off when the exponent is lowered to $\u03b1=0.5$.",
+        "published": "2026-12-11T18:23:18+00:00",
+        "url": "https://arxiv.org/pdf/2612.18959v1",
+        "tags": [
+            "implicit bias",
+            "generative models"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18954v1",
+        "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
+        "authors": [
+            "Ilia Mahrooghi",
+            "Emmanuel Abbe",
+            "Antoine Bosselut"
+        ],
+        "summary": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership inference attacks, developed primarily for pretraining and supervised fine-tuning, typically exploit reduced loss on observed target sequences. However, this principle does not translate directly to RL, where training optimizes rewards over model-generated trajectories rather than computing loss on fixed ground-truth sequences. To adapt membership inference to the RL regime, we examine how RL training leaves traces in generated outputs rather than loss values. We find that RL prompt exposure can leave complementary signals in the model's generated outputs, such as higher confidence in sampled continuations, more consistent solution paths and final answers, more saturated verifier outcomes, and reduced variance across independent rollouts. However, because the magnitude of these signatures varies substantially across model and tasks, no single signal reliably distinguishes seen prompts from unseen ones. In response, we introduce SCAR, which defines 15 measurable signatures of RL exposure, organized into four axes (Self-sharpening, Collapse, Answer saturation, and Rollout-sharpening), and combines them through label-free multi-axis aggregation, avoiding reliance on any single signature. Across eleven unsupervised aggregation rules, combining the four axes consistently improves macro-average performance over individual signatures. Evaluated on the task of prompt membership inference across diverse model-dataset pairs, our strongest aggregation reaches a mean ROC-AUC of 0.764, compared to 0.673 for the strongest individual baseline.",
+        "published": "2026-12-11T18:20:30+00:00",
+        "url": "https://arxiv.org/pdf/2612.18954v1",
+        "tags": [
+            "generative models"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18944v1",
+        "title": "Best Arm Identification with Biased Contexts",
+        "authors": [
+            "James Cheshire",
+            "Stephan Cl\u00e9men\u00e7on"
+        ],
+        "summary": "We study active mitigation of selection bias in statistical learning. That is sequential maximization over a set $\\mathcal{A}$ of the expectation of a reward function $R(a,X)$ w.r.t. a r.v. $X$ drawn from a target distribution $P_T$ possibly different from the (supposedly dominating) source distribution $P_S$ under which rewards are observed. The importance function $dP_T/dP_S(x)$ with which the sequentially observed biased rewards should be ideally weighted being unknown in practice, auxiliary information is assumed to be available in the form of known moments of the target distribution $P_T$ for debiasing purposes. In the batch setting, this problem has already been studied and can be solved under certain conditions in two successive steps: 1) identify a weight function so as to approximate the moments 2) maximize the resulting (empirical version of the) weighted reward. In the active setting, if the problem boils down to identifying the best arm in a stochastic multi-armed bandit (MAB) model, the presence of selection bias strongly affects the complexity of the sequential optimization problem and requires the development of a new algorithmic approach, as we show here. In a fixed confidence setting, we introduce a novel notion of complexity, which accounts for the balance between arm evaluation and (parametric) weight function estimation, establish lower bounds and propose an algorithm proved to be near optimal. Theoretical guarantees are backed up by numerical results.",
+        "published": "2026-12-11T18:11:39+00:00",
+        "url": "https://arxiv.org/pdf/2612.18944v1",
+        "tags": [
+            "optimization",
+            "wildcard"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18930v1",
+        "title": "CRYSTAL: Cluster-geometry-inspired Spectral Algorithm for Binary Latent Feature Models",
+        "authors": [
+            "Yuqi Gu",
+            "Chengzhu Huang",
+            "Zhiyu Xu"
+        ],
+        "summary": "Binary latent feature models arise in many statistical settings, including educational cognitive diagnosis, recommendation systems, ecology, and overlapping community detection. Each observational unit may simultaneously possess multiple latent features, leading to up to $2^K$ distinct latent profiles given $K$ binary features. This combinatorial structure creates prohibitive computational and statistical challenges, and existing likelihood-based or Bayesian methods struggle with even moderate latent dimensions. We propose CRYSTAL (Cluster-geometry-inspired Spectral Algorithm), a scalable and provable spectral method that exploits an interesting geometry: the population singular subspace embeddings of the exponentially many latent profiles form a highly structured \"crystal\" shape of a parallelotope, a higher-dimensional analogue of a parallelogram. Exploiting this geometry, we reduce the recovery of latent profiles to identifying a small number of geometrically distinguished directions in a low-dimensional space. Theoretically, we establish identifiability for models with and without intercepts. In high-dimensional regimes, we prove that CRYSTAL exactly recovers the latent feature matrix with high probability, and we derive nonasymptotic error bounds for parameter estimation. We further prove asymptotic normality of the spectral estimators and develop plug-in covariance estimators for statistical inference. Extensive simulations corroborate the theory, and applications to educational assessment and ecology data illustrate the method's interpretability and scalability.",
+        "published": "2026-12-11T18:01:37+00:00",
+        "url": "https://arxiv.org/pdf/2612.18930v1",
+        "tags": [
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18909v1",
+        "title": "Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design",
+        "authors": [
+            "Shengbo Wang",
+            "Ke Li"
+        ],
+        "summary": "Parallel experimental design (PED) is becoming increasingly challenging as modern scientific applications combine expressive feature representations, massive candidate pools, and high-throughput experimentation. Batch Bayesian optimization (BO) methods improve decision quality through increasingly sophisticated acquisition strategies, but their computational and algorithmic complexity limits scalability to modern PED. In this work, we revisit batch BO from a weight-space perspective and propose the Bayesian Optimization Layer (BOL), a lightweight weight-space decision layer for scalable PED. The weight-space formulation enables an analytical characterization of the discrepancy introduced by deferred feedback: we show that this discrepancy accumulates with batch depth while remaining modulated by posterior uncertainty. Building on this insight, we derive a batch-depth-aware decision distribution via covariance inflation, enabling progressively stronger exploration while leaving posterior inference unchanged. This yields a fully decomposable batch construction strategy in which decisions are generated independently without hallucinated observations or intermediate posterior updates. Experiments on synthetic optimization benchmarks, molecular design, and perturbation screening demonstrate that BOL achieves competitive optimization performance while reducing computational cost by up to three orders of magnitude, making it well-suitable for modern PED.",
+        "published": "2026-12-11T17:45:23+00:00",
+        "url": "https://arxiv.org/pdf/2612.18909v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18876v1",
+        "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
+        "authors": [
+            "Xin Tian",
+            "Jiuliu Lu",
+            "Ephraim Tsalik",
+            "Bart Wanders",
+            "Colleen Knoth",
+            "Julian Knight"
+        ],
+        "summary": "Multiple Instance Learning (MIL) is the standard framework for gigapixel whole-slide image (WSI) classification in computational pathology. However, many MIL aggregators compress heterogeneous tissue regions through shared or globally parameterised pathways, limiting their ability to separate distinct diagnostic evidence within a slide. Mixture-of-Experts (MoE) models offer a natural way to specialise across heterogeneous regions, but conventional softmax routing can lead to imbalanced expert use and spatially fragmented assignments. We propose ROAM (Region-graph OptimAl-transport Mixture-of-experts), a spatially aware MoE-MIL aggregator that routes region tokens to attention-pooling experts through capacity-constrained entropic optimal transport. ROAM first compresses dense patch bags into local region tokens, so routing is performed over tissue neighbourhoods rather than isolated patches. It then uses Sinkhorn optimal transport with explicit expert-capacity marginals to assign region mass to experts and reduce reliance on a few dominant ones. Graph regularisation is applied during the Sinkhorn iterations to reduce fragmented assignments among neighbouring regions. Across four WSI benchmarks, 17 baselines, and two frozen pathology foundation-model encoders, ROAM ranks best or tied-best in 7 of 10 encoder-task settings. Interpretability analysis suggests that ROAM experts develop routing preferences for tumour, stroma, and normal tissue without tissue-level supervision. The code is available at https://github.com/xintian-99/ROAM.",
+        "published": "2026-12-11T17:26:45+00:00",
+        "url": "https://arxiv.org/pdf/2612.18876v1",
+        "tags": [
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18873v1",
+        "title": "Toward Distributionally Robust Decision-Focused Learning",
+        "authors": [
+            "Xuhui Zhang",
+            "Hoomaan Maskan",
+            "Alp Yurtsever",
+            "Suvrit Sra"
+        ],
+        "summary": "Decision-focused learning often relies on point predictions or decides under a single learned distribution, leaving downstream decisions vulnerable to model error. We propose a distributionally robust framework for decision-focused learning that learns a conditional distribution and conformally calibrates a Wasserstein ambiguity set around it. We use empirical Sinkhorn divergences as nonconformity scores, with corrections for entropic regularization and finite-sample estimation error. Under exchangeability and suitable concentration assumptions, the resulting Wasserstein-1 and squared Wasserstein-2 ambiguity sets contain the true conditional distribution with finite-sample marginal coverage. On the coverage event, the robust objective upper-bounds the true conditional expected task loss. We derive gradients through calibration and downstream optimization under regularity conditions, enabling end-to-end task-aware training. Portfolio allocation experiments show improved decision quality over two-stage and stochastic decision-focused baselines.",
+        "published": "2026-12-11T17:25:18+00:00",
+        "url": "https://arxiv.org/pdf/2612.18873v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18872v1",
+        "title": "Balancing Stability and Expressivity in Reservoir Computing",
+        "authors": [
+            "Trevor Larsen",
+            "Dallin Seyfried",
+            "Benjamin Z. Webb"
+        ],
+        "summary": "Reservoir computing has emerged as an effective framework for forecasting dynamical processes, yet our understanding of the relationship between reservoir structure, dynamics, and predictive accuracy remains incomplete. Existing theory primarily emphasizes stability through concepts such as consistency and generalized synchronization, yet consistency alone does not fully explain forecasting performance. To complement stability-based analyses, we introduce four measures of reservoir expressivity (spatial, rate, spectral, and rank diversity) that help quantify the diversity of reservoir responses to a common input. We then establish two related theoretical guarantees for consistency and response diversity: a contraction condition and a diversity-collapse criterion. The contraction condition depends on the reservoir's effective gain, how strongly its internal network can amplify perturbations, whereas the diversity-collapse criterion depends on its effective connectivity, or the strength at the network's weakest coupling. Here we present experiments on the Lorenz, R\u00f6ssler, and Thomas systems which indicate that accurate forecasting emerges from a balance between stability and expressivity. These experiments reveal two high-accuracy regimes common to each system: the classical regime and a high-performance thinned regime consisting of sparse reservoirs with larger spectral scaling. While both regimes exhibit high consistency, different diversity measures identify one regime or the other, providing complementary information that consistency alone does not capture. These results provide new insight into the role of network structure in reservoir computing and suggest practical principles for reservoir design.",
+        "published": "2026-12-11T17:22:52+00:00",
+        "url": "https://arxiv.org/pdf/2612.18872v1",
+        "tags": [
+            "generalization",
+            "approximation"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18863v1",
+        "title": "Polar-Coded Importance Sampling for Scalable Approximate Channel Simulation",
+        "authors": [
+            "Joseph Rowan",
+            "Ashish J. Khisti"
+        ],
+        "summary": "We propose a scheme for the approximate simulation of a memoryless channel at long blocklengths via importance resampling and source polarization. By decoupling the dimension of importance sampling from the blocklength $N$, our method avoids the tension between coding rate and computational efficiency seen in existing importance sampling-based schemes. For a channel $P_{Y \\mid X}$ with iid inputs from a source distribution $P_X$, the asymptotically achievable rate of our scheme as first $N$ and then the number of importance samples grows is the mutual information $I(X;Y)$. We show that under bounded importance weights, the total number of samples needed to control the expected coordinate-wise total variation distance from the true channel is linear in $N$, and polynomial in $N$ if the joint distance is considered instead. Numerical results on AWGN channels demonstrate that our approach outperforms standard importance sampling-based channel simulation in terms of the tradeoff between rate and approximation accuracy for a given sample count.",
+        "published": "2026-12-11T17:16:32+00:00",
+        "url": "https://arxiv.org/pdf/2612.18863v1",
+        "tags": [
+            "approximation"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18853v1",
+        "title": "Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding",
+        "authors": [
+            "Rodolphe Barlogis",
+            "Ferhat Tamssaouet",
+            "Quentin Falcoz",
+            "St\u00e9phane Grieu"
+        ],
+        "summary": "This work relies solely on the physics-informed learning paradigm to train a surrogate model for a classical 2D wave scattering problem and then use this differentiable model to solve the corresponding inverse problem. The test case proposed is a Helmholtz equation defined on a 2D square domain with two scatterers with given geometry. A method developed in previous works is used to encode the geometry and smoothly enforce the homogeneous Neumann boundary condition along their contours. A neural operator is trained to learn the mapping from scatterer configurations to the scattered wavefield over a continuous space of admissible geometries. The differentiability of the learned operator is exploited to solve the inverse problem with gradient descent optimization of the geometry encodings. It is evaluated on different geometries of scatterer that can have any positions on the domain, geometries seen during training or unseen geometries: scatterer of circular shape and arbitrary radius and scatterer with random contours but that remain smooth for different noise levels. The proposed method is purely physics-informed and requires no training data; data generated by the finite element method serves solely as a reference baseline.",
+        "published": "2026-12-11T17:10:57+00:00",
+        "url": "https://arxiv.org/pdf/2612.18853v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18850v1",
+        "title": "GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion",
+        "authors": [
+            "Yaqi Yang",
+            "Ziqi Xu",
+            "Yongli Ren",
+            "Xin Zheng"
+        ],
+        "summary": "Relational databases (RDBs) have attracted increasing attention for representing structured tabular data through multiple tables connected by primary-foreign key relations. Despite recent advances in predictive learning, RDB missing value imputation remains largely unexplored. Unlike single-table imputation, RDB imputation faces several unique challenges, including cross-table dependency capture, complex relational topology learning, and the trade-off between distribution alignment and imputation quality. To address these challenges, we propose the first generative and conditional heterogeneous graph learning framework for relational database imputation, namely conditional heterogeneous Graph diffusion based Relational Database Imputation, dubbed GReDI. Specifically, our proposed GReDI contains three core submodules, including (1) dynamic observation-aware diffusion, (2) intra-table attribute dependency modeling, and (3) distribution-imputation representation consistency, enabling effective and accurate imputation of missing values in RDBs. We further introduce a comprehensive evaluation scheme covering four real-world RDB datasets with four missingness ratios, eleven baseline methods, and three evaluation metrics. Across more than 700 experimental cases, GReDI consistently demonstrates its superior performance for RDB imputation.",
+        "published": "2026-12-11T17:10:07+00:00",
+        "url": "https://arxiv.org/pdf/2612.18850v1",
+        "tags": [
+            "generative models",
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18839v1",
+        "title": "Learning Inference Clocks for Finite-Step Generative ODEs",
+        "authors": [
+            "Zinuo You",
+            "Zijian Shi",
+            "Xin Tian",
+            "Hongbo Bo",
+            "Pengju Zhang"
+        ],
+        "summary": "Finite-step sampling from generative ODEs depends on where a solver evaluates the frozen vector field. We present the Generative Inference Clock Optimization (GICO), an offline method for utility-aware allocation with the generator and solver fixed. A clock is a normalized flow-time density whose inverse CDF yields a grid at the requested evaluation budget. A surrogate fitted to completed-solve utility weights reference densities to anchor a policy conditioned on context, solver, and budget. It guides regularized refinement without further generator evaluations or differentiation through the generator. An exact finite-budget adjoint identity links solver defects to terminal utility; smooth asymptotics motivate a separate allocation surrogate. Experiments cover temporal sequences, molecular 3D coordinates, and images. Temporal errors decrease by up to 10.0% and Kabsch RMSD by 5.4-7.9% relative to uniform grids. Deterministic GICO attains the lowest mean FID in 10/12 low-resolution image settings; its stochastic extension leads in the other two. FID reductions over fixed-reference envelopes reach 30.9%. At full observation budgets on frozen SANA, GICO-global outperforms Bayesian optimization and GICO-prompt outperforms PPO-style clock policies on ImageReward and VQAScore at all tested NFEs. Ablations isolate weighting and refinement gains beyond selection and averaging; held-out tests support context and budget transfer without refitting.",
+        "published": "2026-12-11T17:06:21+00:00",
+        "url": "https://arxiv.org/pdf/2612.18839v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18836v1",
+        "title": "Causal Fairness under Distribution Shifts: Invariance Classes",
+        "authors": [
+            "Alexander Kichutkin",
+            "Alexander Marx"
+        ],
+        "summary": "Fairness guarantees in machine learning are typically established in a fixed data-generating environment. Yet models are deployed across organizations, regions and time with possibly changing data-generating mechanisms. We ask when a predictor that is causally fair in a source environment remains fair under distribution shift. In the standard fairness model, we formalize the absence of disparate treatment and disparate impact, under business necessity considerations, as vanishing direct and indirect causal effects of a sensitive attribute on the prediction. We show that every admissible linear predictor either discards the mediator or removes the average effect of the sensitive attribute on it, and introduce causal invariance classes to characterize which shifts preserve admissibility. The former remain admissible under every shift, the latter exactly when this average effect is preserved, failing linearly otherwise. Since this average depends on the composition of the population, a change in composition alone can break fairness. Relaxing exact admissibility to a tolerance, we derive an invariance-accuracy frontier connecting the two forms, with the exact price of full invariance and a computable invariance radius. Experiments support these claims.",
+        "published": "2026-12-11T17:04:17+00:00",
+        "url": "https://arxiv.org/pdf/2612.18836v1",
+        "tags": [
+            "generative models",
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18827v1",
+        "title": "Accelerating Convergence of ADMM for Quadratic Programming through Per-Constraint Penalty Adaptation",
+        "authors": [
+            "Alberto Zaupa",
+            "Mikael Johansson"
+        ],
+        "summary": "The convergence speed of the Alternating Direction Method of Multipliers (ADMM) is sensitive to the penalty matrix $\u03c1$ that weights constraint violations in the augmented Lagrangian. Schemes that adapt $\u03c1$ online are widely used and known to converge, but existing analyses do not explain why they accelerate ADMM, even though speedups are routinely observed in practice. Moreover, with a single scalar penalty, even the optimal selection strategy cannot guarantee a convergence factor lower than $1/2$ for a strongly convex quadratic program, and this bound worsens as the problem becomes ill-conditioned. We show that this ceiling comes from treating every constraint alike, and that it can be overcome by a class of \\textit{active set aware} rules that adapt each diagonal entry of $\u03c1$ separately, raising the penalty on constraints the iterates push against and lowering it on the rest. Such update rules decouple the two terms that bound the convergence rate, and a subset of them attains a rate that can be made arbitrarily small. The analysis rests on a finite-time active set identification result. As a byproduct, we give a global convergence analysis for $\u03c1$-adaptive ADMM that applies equally to standard scalar schemes. On optimal control benchmarks the predicted sharp convergence is observed, and on the Maros--M\u00e9sz\u00e1ros set the method is competitive with state-of-the-art quadratic programming solvers in terms of performance and reliability, also on problems that violate our theoretical assumptions.",
+        "published": "2026-12-11T16:59:23+00:00",
+        "url": "https://arxiv.org/pdf/2612.18827v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18804v1",
+        "title": "To Schedule or Not to Schedule: A Simple Learning-Augmented Algorithm for Online Scheduling with Rejections",
+        "authors": [
+            "Kaito Baba",
+            "Evripidis Bampis",
+            "Giorgos Mitropoulos",
+            "Aris Pagourtzis"
+        ],
+        "summary": "We consider the classical online scheduling problem with rejections on identical parallel machines to minimize the sum of makespan and total rejection penalty. Adopting a learning-augmented framework, we investigate how predictions of unknown quality can improve performance. We introduce a novel prediction model where each job arrives with an unreliable binary suggestion to either accept or reject it. Based on this model, we propose an algorithm that uses a continuous trust parameter to adjust the rejection threshold according to the provided prediction. We show that these predictions admit natural error measures that yield strong performance guarantees. Specifically, our analysis proves that when predictions are perfectly accurate and fully trusted, the competitive ratio of the algorithm approaches $2 - 1/m$, which is optimal among algorithms that list-schedule the accepted jobs, improving upon the classical $1+\u03c6$ barrier that is the best possible asymptotic ratio without predictions. Furthermore, the performance degrades smoothly as the prediction error increases. Finally, the algorithm provides a robustness guarantee that asymptotically matches the best-known classical bounds when predictions are completely distrusted. Numerical experiments confirm our theoretical findings.",
+        "published": "2026-12-11T16:38:03+00:00",
+        "url": "https://arxiv.org/pdf/2612.18804v1",
+        "tags": [
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18783v1",
+        "title": "Machine-learned molecular dynamics on a photonic processor",
+        "authors": [
+            "Pascal Friederich"
+        ],
+        "summary": "Machine-learned interatomic potentials give near-quantum accuracy in molecular dynamics, but every femtosecond time step requires a full network evaluation, which limits the accessible timescales. Photonic processors promise fast and energy-efficient matrix products, yet it is unknown whether simulations, in which every output becomes the next input, tolerate their analog errors, and what speed-up can potentially be expected. Here we run molecular dynamics with neural-network potentials evaluated on one of the first commercially available photonic processors, for proton transfer in a water cluster, lithium diffusion in a solid electrolyte and a ring-closing reaction. Networks distilled from foundation models into the operations of the photonic processor reproduce the structure, dynamics and free energies of the same networks on a CPU, mostly within statistical noise. We show that the precision of current photonic hardware meets the error tolerance of molecular dynamics, for a global descriptor once the few products amplified by the chain rule stay on the CPU. The time per call of the photonic processor already meets the requirement for a speed-up, and we determine the throughput at which future photonic processors that evaluate the whole network would accelerate atomistic simulations, several-fold for single networks and by more than an order of magnitude for committees of networks.",
+        "published": "2026-12-11T16:26:32+00:00",
+        "url": "https://arxiv.org/pdf/2612.18783v1",
+        "tags": [
+            "generative models"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18771v1",
+        "title": "Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift",
+        "authors": [
+            "Huy Hoang Le",
+            "Kim-Anh Nguyen",
+            "Guang Lin"
+        ],
+        "summary": "We propose a physics-residual conformal prediction framework for Deep Operator Network (DeepONet) surrogates of stochastic partial differential equations under distribution shift. Data-driven conformal wrappers lose coverage when shifted errors exceed training-range cutoffs, whereas raw residuals amplify high-frequency oscillations and mix forcing with bias. Assuming known forcing metadata, we precondition equation residuals with a constant-coefficient Poisson resolvent via the discrete sine transform, integrating twice spatially to track solution error in energy space without out-of-distribution solution labels at deployment. Pairing this resolvent with a moment-decoupled DeepONet and last-layer Laplace variance separates aleatoric scatter from epistemic error without ensembles, while optional weak-form Galerkin updates refine sparse-sensor predictions. We prove two-sided energy equivalence for elliptic diffusion, bound reconstruction and nonlinear perturbations, and establish finite-width bands, finite-sample marginal validity for unweighted exchangeable calibration, and drift-dependent bounds for similarity-weighted calibration under explicit assumptions. Across elliptic, cubic, two-dimensional, geological (20-seed confidence intervals), and 5-seed parabolic benchmarks, the proposed DeepONet configurations maintain near-nominal to conservative field-level coverage where standard conformal baselines collapse. On one-dimensional linear diffusion, they achieve up to 3.5-fold lower Winkler scores than coverage-compliant baselines. Five-seed ablations also identify limits under extreme sensor aliasing, forcing misspecification, and aggressive posterior contraction.",
+        "published": "2026-12-11T16:20:40+00:00",
+        "url": "https://arxiv.org/pdf/2612.18771v1",
+        "tags": [
+            "generalization",
+            "generative models"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18757v1",
+        "title": "A diffusion model based on quantum-channel corruption: Application to oral cancer images",
+        "authors": [
+            "Ada Nu\u00e9valos-Gadea",
+            "Yolanda Vives-Gilabert",
+            "Jos\u00e9 V. Bag\u00e1n",
+            "Jos\u00e9 D. Mart\u00edn-Guerrero"
+        ],
+        "summary": "Severe data scarcity and high morphological heterogeneity hinder the training of deep learning models for medical imaging. Standard diffusion models rely almost exclusively on additive Gaussian noise; we investigate whether quantum noise, traditionally viewed as an obstacle in current quantum computers, can serve as a physically motivated degradation mechanism for generative synthesis. We introduce a quantum-inspired diffusion model whose forward process simulates a pixelwise single-qubit depolarizing channel, and compare it with a Gaussian baseline on oral cancer images. Because this corruption is discrete, stochastic and pixel-dependent, it lacks a separable additive residual, so standard Gaussian samplers do not apply; we therefore adapt two restoration algorithms from the Cold Diffusion framework for the reverse process. To address data scarcity, both models use the same U-Net backbone, pre-trained on 6,266 general intraoral images and fine-tuned on 517 photographs of oral squamous cell carcinoma from 337 patients. Performance is assessed with Fr\u00e9chet Inception Distance (FID), Kernel Inception Distance (KID) and CLIP Maximum Mean Discrepancy (CMMD) under bootstrap resampling, complemented by qualitative inspection. The classical model obtains better scores on all three metrics (test FID 199.2 vs. 232.0). Nevertheless, the quantum-inspired model resolves the reverse trajectory and generates structurally coherent and chromatically consistent samples in a real, heterogeneous clinical domain, while requiring fewer reverse-process evaluations (1.85 s vs. 3.8 s per image). Since quantum computers are inherently noisy, this forward process is a natural fit for quantum hardware. These results support depolarizing-channel corruption as a viable degradation mechanism for diffusion-style generation in data-scarce medical imaging.",
+        "published": "2026-12-11T16:14:49+00:00",
+        "url": "https://arxiv.org/pdf/2612.18757v1",
+        "tags": [
+            "generative models"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18749v1",
+        "title": "Decision-Rule-Driven Interpretable Interactive Multiobjective Optimization",
+        "authors": [
+            "Salvatore Greco",
+            "Jingyi Wang",
+            "Roman S\u0142owi\u0144ski"
+        ],
+        "summary": "This work is situated within the paradigm of Artificial Intelligence for Decision Aiding (AIDA), where intelligent systems support, rather than replace, the decision maker in complex decision processes with multiple conflicting objectives. We propose an interpretable interactive multiobjective optimization framework in which the preference model guiding the search over the Pareto front is transparent and cognitively accessible, relying on preference learning from holistic preference information provided by the decision maker. The procedure alternates calculation and decision phases. In the calculation phase, a sample of Pareto-optimal solutions is generated by projecting the current Ideal point onto a hyperplane grid spanned by individual optima, using the Achievement Scalarizing Function. In the decision phase, the decision maker classifies a sub-sample of solutions as \"Good\" or \"Not good\". From this classification, \"if-then\" rules are induced using the Dominance-based Rough Set Approach (DRSA). The rules are then transformed into constraints of the optimization problem, favouring \"Good\" and avoiding \"Not good\" solutions, guiding convergence toward Pareto-optimal regions aligned with the decision maker's preferences. The induced rules serve directly as the preference model, without numerical aggregation. The same natural-language rules, arguing for or against Pareto-optimal solutions, are used for preference modelling, optimization and explanation, yielding a unified, inherently interpretable framework. Two decision-phase settings are considered: (A) classification of all sub-sample solutions, or (B) classification of a single solution selected via active learning. Experiments with a simulated decision maker show faster convergence in setting B, highlighting the value of preference and active learning combined with rule interpretability.",
+        "published": "2026-12-11T16:09:08+00:00",
+        "url": "https://arxiv.org/pdf/2612.18749v1",
+        "tags": [
+            "optimization",
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18747v1",
+        "title": "Corrector-Based Diffusion Posterior Sampling",
+        "authors": [
+            "Christopher Williams",
+            "Saifuddin Syed",
+            "Paul Tiede",
+            "Arnaud Doucet"
+        ],
+        "summary": "We propose a corrector-based framework for posterior sampling with diffusion priors that requires no interacting or weighted particle system. Rather than treating plug-in $x_0$ guidance as an approximate posterior transport, we use the plug-in surrogate to form an endpoint-consistent annealing path and rely on stabilised Langevin correctors for equilibration. The key object is a conditional Langevin geometry on the surrogate path: infinitesimal perturbations of the corrected dynamics define a parametrisation-invariant length, whose associated energy yields the asymptotically energy-minimising annealing discretisation for a fixed path and Langevin step scale. On multimodal and stiff inverse problems, DPS-score backward-SDE and probability-flow-ODE predictors exhibit branch averaging, dead zones, and off-manifold jumps that persist under finer discretisation. In contrast, our sampler degrades gracefully when under-resolved and increasingly recovers the posterior geometry as computation grows. Applied to black hole imaging, specifically imaging M87*, it recovers the expected ring morphology without per-level tuning of the guidance and reveals a recurrent, well-fitting annular alternative concealed by the posterior mean.",
+        "published": "2026-12-11T16:08:36+00:00",
+        "url": "https://arxiv.org/pdf/2612.18747v1",
+        "tags": [
+            "generative models"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18744v1",
+        "title": "A predict-then-optimize framework for commercial-humanitarian airlift assignments under operational uncertainty",
+        "authors": [
+            "Micah M. Borrero",
+            "Shraddha Rana",
+            "Max Z. Li"
+        ],
+        "summary": "Humanitarian organizations face a high degree of uncertainty in delivering aid to disaster-affected regions, particularly when relying on commercial air carriers for the middle-mile transportation. This arises because logistics coordinators cannot directly observe the slack cargo capacity on scheduled commercial flights, making it difficult to determine whether a given flight can accommodate a shipment on short notice. Consequently, initially cost-effective shipment routes may prove infeasible, requiring costly reassignment through alternative air and ground transportation links. To address this challenge, we develop a data-driven predict-then-optimize framework that synthesizes publicly available airline operational data with historical humanitarian shipment records to estimate latent operational slack capacity and inform multimodal routing assignments, made by a coordinator, under air transportation capacity availability uncertainty. Specifically, we leverage simulation-based inference to characterize the distribution of slack capacity, accounting for latent operational constraints and the censored nature of historical shipment records. These estimates are then incorporated into a two-stage stochastic optimization model that selects robust initial shipment routes by balancing upfront transportation costs against the expected costs of subsequent reassignment. Given a representative shipment scenario, the proposed framework reduces total estimated transportation costs by approximately 8% relative to historical shipment assignments. Furthermore, when routing decisions are made without accounting for downstream recourse, the total expected costs increase by approximately 39% compared with the proposed stochastic formulation. These findings demonstrate that incorporating inferred capacity uncertainty into humanitarian shipment planning can reduce costs and improve operational robustness.",
+        "published": "2026-12-11T16:05:33+00:00",
+        "url": "https://arxiv.org/pdf/2612.18744v1",
+        "tags": [
+            "optimization",
+            "generative models",
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18713v1",
+        "title": "On an Analytical and Numerical Approach to the Identification of Memory Kernels in Thermomechanics",
+        "authors": [
+            "Yevgeniya V. Semenova",
+            "Vasyl Semenov",
+            "Nataliya Vasylyeva"
+        ],
+        "summary": "In this paper, we discuss an inverse problem for identifying the order $\u03b3$ of a singularity in weakly singular memory kernels in the integro-differential equations of both parabolic and hyperbolic type stated in a spatial bounded domain $\u03a9\\subset\\mathbb{R}^{n},$ $n\\geq 1$. The particular cases of such problems arise in the linear viscoelasticity and the heat conduction in materials with memory. To prove the global well-posedness of this problem, we propose a unified approach (for both types of equations) based on the explicit formula linking $\u03b3$ with a unique local classical solution ''in average'' of the corresponding direct problems. The existence of more regular solutions and stability estimates are also addressed in the work. Moreover, the proposed method gives rise to a constructive regularized numerical algorithm to reconstruct a singular part of memory kernels, which is effective in the practically important case of discrete noisy measurements. Finally, the performance of this algorithm demonstrated by series numerical tests for one-, two- and three-dimensional domain $\u03a9$.",
+        "published": "2026-12-11T15:44:03+00:00",
+        "url": "https://arxiv.org/pdf/2612.18713v1",
+        "tags": [
+            "generalization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18695v1",
+        "title": "Efficient Online Decision Trees with Rademacher Bounds",
+        "authors": [
+            "Kirsten K\u00f6bschall",
+            "Sebastian Buschj\u00e4ger",
+            "Sascha M\u00fccke",
+            "Lisa Hartung",
+            "Stefan Kramer"
+        ],
+        "summary": "Decision trees provide an efficient and interpretable approach to non-stationary data streams, but maintaining accuracy under tight time constraints remains challenging. Existing streaming methods rely mostly on heuristic impurity measures and the Hoeffding inequality to trigger splits, ignoring model size and thereby producing excessively deep trees with slow runtime performance. We propose Online Rademacher Trees (ORT), a streaming algorithm that integrates a data-dependent estimate of the Rademacher complexity of binary decision trees into the split decision process. At each arrival of a new instance, ORT evaluates a split by computing an upper bound on the expected generalization error that combines an estimator of (i) the empirical error and (ii) the Rademacher complexity of the tree after the split. A split is performed only when the bound decreases, providing a principled, complexity-aware criterion for structural growth that is motivated by improved generalization guarantees. Experiments on 18 data streams show that ORT matches baseline accuracy when tree size is unconstrained and achieves the best accuracy per node under explicit size budgets, making it particularly suitable when memory, latency, or interpretability requirements constrain tree growth. ORT statistically outperforms Hoeffding splitting on 10 streams while reducing the number of nodes by a factor of 2.83.",
+        "published": "2026-12-11T15:32:48+00:00",
+        "url": "https://arxiv.org/pdf/2612.18695v1",
+        "tags": [
+            "generalization",
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18672v1",
+        "title": "Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models",
+        "authors": [
+            "Mohan Wang",
+            "Yanran Li",
+            "Fengxiang He",
+            "Fengshuo Liu",
+            "Jing Wang",
+            "Atsushi Suzuki",
+            "Xiaosong Yang",
+            "Jian Jun Zhang",
+            "Lu Yin"
+        ],
+        "summary": "Looped language models enable test-time compute scaling through depth extrapolation, but whether safety alignment generalizes beyond the training depth remains unclear. We find a fundamental dissociation between refusal representations and refusal behavior: information distinguishing harmful from benign requests can remain linearly decodable even when coherent refusal breaks down, with generation degeneration masking behavioral failure behind low attack success rates. Our analysis identifies two contributing mechanisms: rotation of the refusal direction before substantial loss of linear separability, and bidirectional coupling between the refusal coordinate and its orthogonal complement. Notably, restoring linear separability at the final loop recovers less than a quarter of the lost effective refusal rate in Ouro-1.4B. To investigate whether preserving the refusal coordinate throughout recurrent computation can recover behavior, we introduce SafeLoop, a training-free, input-adaptive activation intervention. SafeLoop improves effective refusal by 29 percentage points in Ouro-1.4B at six times its training depth, with smaller gains in converted models. Its benefits are limited by generation degeneration and existing readout alignment, and can come at the cost of over-refusal. These findings suggest that reliable safety alignment across inference depths requires both representational alignment and generation stability.",
+        "published": "2026-12-11T15:20:43+00:00",
+        "url": "https://arxiv.org/pdf/2612.18672v1",
+        "tags": [
+            "generalization",
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18662v1",
+        "title": "Multiscale Graph-Spectral Kernel Learning for Small-Sample Multimodal Alzheimer's Disease Classification",
+        "authors": [
+            "Aidan Chen",
+            "Chee-Ming Ting",
+            "Junn Yong Loo",
+            "Fuad Noman"
+        ],
+        "summary": "Gray-matter (GM) and fractional-anisotropy (FA) MRI provide complementary structural information for Alzheimer's disease (AD) classification, yet identifying informative anatomical scales and cross-modal interactions remains challenging in small cohorts. Existing multimodal, graph-based, and Bayesian approaches address multiscale representation, anatomical structure, and relevance learning largely separately. We propose AG-SMKL, an Atlas-Graph Spectral Multiple Kernel Learning framework that represents regional GM and FA on a shared atlas graph, decomposes them into raw, smooth, and residual signals at multiple heat-diffusion scales, constructs unimodal and scale-matched cross-modal kernels, and learns their relevance through Gaussian-process evidence using the full training fold. On OASIS-3 (N = 244), AG-SMKL achieves 82.4% accuracy and 0.891 AUC, the highest mean performance on both metrics among the evaluated methods. Ablations show that evidence-based kernel weighting improves accuracy by approximately 5.7 percentage points over uniform kernel averaging, while the learned relevances consistently concentrate on the coarsest-scale GM residual, highlighting the importance of suppressing broad subject-level variation.",
+        "published": "2026-12-11T15:13:52+00:00",
+        "url": "https://arxiv.org/pdf/2612.18662v1",
+        "tags": [
+            "generative models"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18661v1",
+        "title": "From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars",
+        "authors": [
+            "Andrija Petrovi\u0107",
+            "Milo\u0161 Mili\u0107evi\u0107",
+            "Emilija Stevanovi\u0107",
+            "Vasilije Todorovi\u0107",
+            "Andreja Andreji\u0107"
+        ],
+        "summary": "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one character into a 6.6M-parameter autoregressive step model that generates the full 416x720 frame from speech alone, at about 13x real time on a single GPU and with dozens of concurrent real-time streams per GPU after TensorRT compilation. The recipe is identical for every character and needs no landmarks, no 3D model and no per-character tuning: an autoencoder at 5 latents per second whose encoder sees a five-frame window, head stabilisation, an L1 step model trained free-running, a mouth expert trained with lip-sync and perceptual losses that never re-enters the history, and a reference decoder trained adversarially against discriminators on frozen DINOv3 features. We evaluate on six characters (two studio presenters, two photorealistic synthetic people, a stylised CGI character and an anime character) and compare with open-source lip-sync and talking-head methods. On the four characters trained with the full recipe, lip-sync confidence exceeds the teacher's on every character, and the reference decoder raises facial detail from 0.60 to 0.87 of the teacher's while halving FID. The face-detector-based methods we compare with cannot process the anime character without manual help, whereas the recipe applies unchanged. We also trace uneven motion of the student to dropping teacher frames and encoding keyframes only, and show that a five-frame encoder window at the native 25 fps makes the mouth motion as even as the teacher's. Code and an end-to-end training pipeline accompany the paper.",
+        "published": "2026-12-11T15:12:56+00:00",
+        "url": "https://arxiv.org/pdf/2612.18661v1",
+        "tags": [
+            "generative models",
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18647v1",
+        "title": "TREK: Benchmarking Reaction-Level Transition-State Ensemble Recovery",
+        "authors": [
+            "Yaotian Yang",
+            "Jiangjie Qiu",
+            "Zhiyao Luo",
+            "Honghao Chen",
+            "Han Tang",
+            "Zhiyi Xia",
+            "Zirong Wu",
+            "Yifei Zhang",
+            "Ruifeng Li"
+        ],
+        "summary": "Accurate transition-state generation for a known reactant-product pair does not establish recovery of the alternatives associated with a reaction. Measuring this broader capability requires a benchmark whose unit is the reaction and whose output is a set. We introduce TREK (Transition-state Recovery for Ensemble Kinetics), a benchmark for budgeted TS-ensemble recovery from complete retained reactant and product conformer sets. Constructed from 10,073 Transition1x reactions via GOAT-inspired endpoint exploration, same-level GFN2-xTB source control, and 0.10 \u00c5 re-clustering, TREK organizes 1,666 reactions and 19,812 candidate endpoint pairs around 5,793 reference targets: 1,666 original source TSs plus 4,127 newly discovered geometry families. Two controlled tasks distinguish known-pair single-proposal generation from reaction-level recovery with target-blind pair selection and a shared budget. Pair-aware one-to-one matching measures reference recovery, while stagewise decomposition attributes gaps to selection, capacity, and geometry/diversity. Across five generators, leading models achieve 82.8-88.7% known-pair hit rates on source-test reactions at 0.50 \u00c5, alongside 52.5-61.0% complete-set recovery. Selection and geometry/diversity dominate over slot capacity, and candidate deduplication separates single-shot precision from effective exploration. Even the five-model union leaves 352 reactions incompletely recovered despite hitting every reaction at least once. Frozen ORCA/B97-3c and bidirectional IRC audits over 287 reference candidates and 83 stratified model guesses further distinguish structural matching from full-chain physical refinement. The TREK dataset is publicly available at https://huggingface.co/datasets/yaotianvector/Trek.",
+        "published": "2026-12-11T15:06:08+00:00",
+        "url": "https://arxiv.org/pdf/2612.18647v1",
+        "tags": [
+            "generative models"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18631v1",
+        "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+        "authors": [
+            "Hikari Otsuka",
+            "Daiki Chijiwa",
+            "Daichi Fujiki",
+            "Susumu Takeuchi",
+            "Masato Motomura"
+        ],
+        "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained model performance without additional training. To understand this gap, we theoretically analyze the limitations of approximating the exponential kernel in softmax attention with RFs. We prove that unbiased RF-based linearization suffers from unavoidable kernel-approximation errors that grow exponentially, even under practical input configurations. Furthermore, we empirically validate our theoretical results and investigate how kernel-approximation errors affect downstream task performance in training-free linearization. We find that a small number of unbiased RF-based kernel approximations with large errors can substantially contribute to downstream performance degradation.",
+        "published": "2026-12-11T14:59:58+00:00",
+        "url": "https://arxiv.org/pdf/2612.18631v1",
+        "tags": [
+            "approximation"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18623v1",
+        "title": "Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials",
+        "authors": [
+            "Nicholas Casetti",
+            "Connor Coley"
+        ],
+        "summary": "Machine-learned interatomic potentials (MLIPs) enable atomistic simulations at a fraction of the cost of electronic structure calculations, but the growing computational demands of increasingly capable models limit the scale and duration of simulations. Sparse mixture-of-experts (MoE) architectures offer a way to increase model capacity without proportionally increasing inference cost. Here, we develop a sparse MoE graph-free transformer MLIP by converting the feed-forward layers of a trained dense model into smaller experts, routing each atom to a single expert per layer. We investigate fixed routing based on chemical element and learned routing with auxiliary-loss-free load balancing. Trained on the OMol25 dataset, the element-routed model recovers 81% of the force accuracy improvement achieved by increasing dense model size from 218M to 1.28B parameters, while running 4.3 times faster than the larger model and only 3% slower than the smaller one. Element routing outperforms learned routing, particularly for abundant chemical elements. In molecular dynamics, the sparse model maintains stability comparable to the larger dense model and reproduces the thermal unfolding behavior of a gas-phase polyalanine helix. These results demonstrate that sparse expert routing can substantially improve the accuracy-efficiency tradeoff of MLIPs, enabling greater model capacity without a proportional increase in inference cost.",
+        "published": "2026-12-11T14:54:18+00:00",
+        "url": "https://arxiv.org/pdf/2612.18623v1",
+        "tags": [
+            "generalization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18620v1",
+        "title": "Heavy-ball Frank-Wolfe can converge or cycle on the same problem depending on the split",
+        "authors": [
+            "Brendan O'Donoghue"
+        ],
+        "summary": "We split a one-dimensional quadratic in two ways and run heavy-ball Frank-Wolfe from the same initial point, with the same initial momentum and the same constant step. With quadratic summands the iterates converge to the minimizer. With smooth, strongly convex summands they approach an attracting four-cycle. The two decompositions even have identical Lipschitz constants for the maps evaluated by the algorithm. We give the four states explicitly and prove a small-step convergence bound whose order is sharp over the full class of composite problems and initial states.",
+        "published": "2026-12-11T14:53:35+00:00",
+        "url": "https://arxiv.org/pdf/2612.18620v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18616v1",
+        "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+        "authors": [
+            "Berenger Bramas",
+            "Clement Flint"
+        ],
+        "summary": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact critical-leaf particle-to-particle (P2P), rank-r spectral quadrupole (p = 2) far-field corrections (M2P) via Stein's identity, and monopole (p = 0) approximations on negligible clusters. Evaluating N KV sources against G << N queries (d = 128) favors metric-clustered treecodes (P2M + M2P + P2P over BIRCH balls) over spatial octrees or Fast Multipole (M2L) methods. We co-design (i) a zero-padding CSR-packed SoA layout with five CUDA-Graph-safe fused Triton kernels (64-wide Tensor Core tiles, zero host sync) and (ii) a 100% GPU multiblock BIRCH builder/flusher (2.53 us/tok) via matrix-free Cholesky-QR subspace iteration. On RTX 5090, our kernel reaches 1,760 GB/s (98.2% GDDR7 peak) and 7.37x speedup over cuDNN SDPA at 256k context (1.93x-2.00x on untuned H100 NVL). Across Qwen2.5-7B (128k, YaRN) and Llama-3.1-8B (64k RTX 5090; 128k H100 NVL), BIRCH-TC achieves 1.45x end-to-end speedup and 3/3 needle retrieval at 8.4%-8.6% KV bytes (11.6x-11.9x compression, 0.5% P2P tokens). On 128k Llama-3.1-8B, +1.0%-1.2% far-field bytes cuts KL divergence vs. hard pruning by 14.0x-25.6x on RULER (KL = 0.0031 at 8.6% B, 99% Top-1; KL = 0.0007 at 19.5% B, 100% Top-1), avoids a +1.39 PPL collapse on 128k prose (Moby Dick: 12.468 vs. 12.491 exact at 10.2% B), and beats Quest by 5.5x-33x in KL.",
+        "published": "2026-12-11T14:51:14+00:00",
+        "url": "https://arxiv.org/pdf/2612.18616v1",
+        "tags": [
+            "approximation"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18609v1",
+        "title": "Decoding JEPAs in Ultrasound Imaging",
+        "authors": [
+            "Marina Crespo-Aguirre",
+            "Simon B\u00f6hi",
+            "Paul Fischer",
+            "Julia E. Vogt",
+            "Thomas M. Sutter",
+            "Ece Ozkan"
+        ],
+        "summary": "Ultrasound (US) is a routinely acquired imaging modality in clinical practice, due to its low cost, portability and non-invasive nature. However, US-based clinical decision-making relies on fine-grained visual features that can be degraded by speckle and acquisition-dependent artifacts (i.e. depth attenuation, acoustic shadowing, and blur). Masked Autoencoders (MAEs) learn robust representations from only a few image patches, but rely solely on pixel-based reconstruction, learning redundant low-level features and remaining sensitive to pixel-level noise. In contrast, Joint Embedding Predictive Architectures (JEPAs) learn higher-level representations by predicting directly in the latent space, but overlook low-level spatial details, limiting the encoder's ability to capture subtle visual patterns crucial for accurate diagnosis. We propose DecJEPA, a Decoded-JEPA pretraining framework that combines latent-space prediction with pixel-level reconstruction, enhancing attention to fine-grained visual information while retaining the benefits of latent-based learning. Moreover, we extend pretraining with a spectral-masking data augmentation strategy that injects robustness and generalization into the encoder. By aligning the representations of corrupted regions with high-quality target regions, we enhance the encoder's ability to decode structure from noise. On external datasets, our method achieves the strongest overall performance among methods of similar architecture size, and remains competitive with larger state-of-the-art baselines. Under simulated acquisition artifacts, our approach achieves the highest overall performance, with the largest gains under severe corruptions. These findings highlight the potential of combining pixel-level reconstruction and latent-space prediction to improve the discriminative capabilities and corruption robustness of ultrasound image representations.",
+        "published": "2026-12-11T14:44:16+00:00",
+        "url": "https://arxiv.org/pdf/2612.18609v1",
+        "tags": [
+            "generalization",
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18583v1",
+        "title": "Reading the Chat Room: Classifying Intents within an Irish Casual Football Community for Use in Automated Admin",
+        "authors": [
+            "Se\u00e1n Healy",
+            "James Weir"
+        ],
+        "summary": "Casual football is organised in WhatsApp groups, where admins must read every reply to ascertain who is playing. We deploy a system that interprets messages and records sign-ups and withdrawals automatically, without asking players to install an RSVP app or to follow prescriptive protocols. Hiberno-English complicates the NLP approach: replies often lack a plain yes or no, and senders readily express uncertainty or merely imply their RSVP. A hierarchical stack of tree ensembles over linguistic and non-linguistic features, with a fine-tuned 2B-parameter decision model as one input, reaches 0.855 macro F1 on seven-way intent classification. At 95% precision it fully automates 70% of sign-ups and 86% of withdrawals; less certain messages are clarified by a chatbot. We argue that automation thresholds should be derived from time saved rather than arbitrary precision targets, and we derive this cutoff from two measurable durations. The system has served a 170-member group since 26 November 2026.",
+        "published": "2026-12-11T14:30:28+00:00",
+        "url": "https://arxiv.org/pdf/2612.18583v1",
+        "tags": [
+            "generative models"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18568v1",
+        "title": "When Safety and Task Accuracy Diverge in Language Models with Circuit Breakers",
+        "authors": [
+            "George Yakushev",
+            "Kirill Pupkov",
+            "Stepan Epifantsev"
+        ],
+        "summary": "Can a language model retain its ability to follow instructions even as its safeguards weaken? We study two open-weight models with circuit breakers, Llama 3 8B and Mistral 7B. In our benchmark comparison, we clip activations along a direction estimated from requests that elicit incoherent responses and from benign controls. Plain clipping uses one threshold to determine which token states to change and how far to move them. Gated clipping separates these decisions. On both models, gated clipping yields higher accuracy than plain clipping on all three capability benchmarks. On Llama, IFEval accuracy is nearly identical before and after gated clipping (67.7% and 67.8%), while harmful compliance on AdvBench rises from 1 to 355 of 520 requests (0.19% to 68.27%). On Mistral, IFEval accuracy falls by 5.2 percentage points and AdvBench compliance rises from 0 to 120 of 520 requests (23.08%). Task accuracy alone can therefore give a misleading picture of safeguard robustness.",
+        "published": "2026-12-11T14:22:33+00:00",
+        "url": "https://arxiv.org/pdf/2612.18568v1",
+        "tags": [
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18557v1",
+        "title": "FedIBS: Federated Vision-Language Adaptation via Intrinsic Bias Selection",
+        "authors": [
+            "Xiaoming Wu",
+            "Wei Wenyu",
+            "Xin Wang",
+            "Ming Yang"
+        ],
+        "summary": "Federated adaptation of large vision-language models (VLMs) is appealing for privacy-sensitive applications but must contend with client data heterogeneity, strict communication budgets, and on-device inference constraints. Recent methods predominantly introduce additive adaptation interfaces, such as learnable prompts or adapter modules, which attach extra trainable components to the frozen backbone, inflating both parameter counts and inference latency. We challenge this additive paradigm and ask: can robust federated VLM adaptation be achieved through a compact intrinsic interface alone? We answer this question with FedIBS (Federated Intrinsic Bias Selection), a module-free framework that fine-tunes only the biases in feed-forward network projections. FedIBS operates on existing backbone parameters and introduces zero additional inference cost. To make such compact intrinsic adaptation viable under heterogeneous clients, we further propose a Fisher-guided progressive masking mechanism that disentangles shareable and personalized bias blocks. Each client retains personalized blocks locally and communicates only the shareable subset for aggregation, enabling sparse communication while preserving client-specific adaptation. Extensive experiments on diverse datasets and heterogeneity settings demonstrate that FedIBS consistently outperforms recent federated prompt- and adapter-based baselines in both personalization and generalization, all while achieving substantially lower communication cost.",
+        "published": "2026-12-11T14:16:22+00:00",
+        "url": "https://arxiv.org/pdf/2612.18557v1",
+        "tags": [
+            "generalization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18525v1",
+        "title": "On the hybrid proximal extragradient and Tseng's modified forward-backward-forward algorithms in set-constrained and composite strongly quasiconvex optimization",
+        "authors": [
+            "Maicon Marques Alves",
+            "Sorin-Mihai Grad",
+            "Titus Pinta"
+        ],
+        "summary": "We propose an inexact (relative-error) hybrid proximal extragradient algorithm for solving set-constrained and composite smooth strongly quasiconvex optimization problems. For the set-constrained case, we prove linear convergence of the hybrid proximal extragradient algorithm and also derive a version of the Tseng's modified forward-backward-forward method (which also converges linearly) when the objective function has a Lipschitz-continuous gradient and the feasible set is simple to project onto. For the composite case, under the assumption that the prox-friendly convex component of the objective function has a uniformly bounded subdifferential, we obtain a sublinear rate of convergence. A version of the Tseng's modified forward-backward-forward method is delivered in the composite case, too. The proposed iterative methods are then extended to the nonsmooth case for both set-constrained and composite optimization problems by means of the strong subdifferential of the involved strongly quasiconvex function. Numerical experiments illustrate the theoretical achievements.",
+        "published": "2026-12-11T13:56:27+00:00",
+        "url": "https://arxiv.org/pdf/2612.18525v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18524v1",
+        "title": "Beyond Optimal Scaling: Adaptive High-dimensional Sub-Cauchy Sampling via Geometry Matching",
+        "authors": [
+            "Asger Waagepetersen",
+            "Sanket Agrawal",
+            "Gareth O. Roberts",
+            "Jun Yang"
+        ],
+        "summary": "The sub-Cauchy projection sampler is a Markov chain Monte Carlo (MCMC) method based on a generalization of stereographic projection that maps Euclidean space onto a spherical cap of a hypersphere. The projection parameters allow the sampler to match the high-dimensional geometry of the target distribution, accommodating heavy tails and skewness. How to tune these parameters in a principled way, however, remains a key open problem. We show that optimal scaling theory alone cannot resolve this problem; the optimality condition it yields is necessary for optimal tuning but does not determine the projection parameters uniquely. We therefore go beyond optimal scaling and extend its theory to what we call geometry matching. This yields two criteria that discriminate between parameters that optimal scaling cannot tell apart and give concrete guidance for adaptive tuning. Building on this theory, we propose two geometrically adaptive versions of the sampler and demonstrate in numerical experiments that choosing the projection parameters adaptively substantially improves performance. Separately, we close a gap in adaptive MCMC theory with a central limit theorem for all square-integrable test functions under a global simultaneous minorization condition.",
+        "published": "2026-12-11T13:56:03+00:00",
+        "url": "https://arxiv.org/pdf/2612.18524v1",
+        "tags": [
+            "generalization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18518v1",
+        "title": "Learning Monitorable Specifications for Early Failure Detection via Robustness-Guided Memetic Search",
+        "authors": [
+            "Andrea Brunello",
+            "Luca Geatti",
+            "Angelo Montanari",
+            "Nicola Saccomanno"
+        ],
+        "summary": "Early failure detection aims at identifying precursors of system failures early enough to enable corrective intervention. One promising approach is to learn interpretable temporal logic specifications from historical system traces and use them as formal runtime monitors that detect such precursors during system execution, issuing irrevocable verdicts. Existing learning methods, however, treat the formula space as an unstructured combinatorial search problem, often ignoring its formal semantic structure. To address this limitation, we focus on pure-past Signal Temporal Logic and show that its formulas are naturally organized by relations of generalization and restriction induced by its quantitative semantics, i.e., robustness. We identify a set of structural rewriting rules that transform a formula into a more general or more restrictive one, and prove that these rewritings are sound with respect to these relations. We leverage this theoretical result to develop a memetic formula-learning algorithm that combines evolutionary search with robustness-guided structural refinement, and optimization of numerical thresholds and temporal bounds. Experiments on three early failure detection benchmarks show that our approach matches or surpasses state-of-the-art F1 scores with reduced search effort, while offering a choice of trade-offs between false alarms and preemptiveness.",
+        "published": "2026-12-11T13:50:01+00:00",
+        "url": "https://arxiv.org/pdf/2612.18518v1",
+        "tags": [
+            "optimization",
+            "generalization",
+            "generative models",
+            "ai safety"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18506v1",
+        "title": "Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations",
+        "authors": [
+            "Chen Yang",
+            "Yueci Deng",
+            "Zhiyuan Hong",
+            "Xudong Han",
+            "Jian Chen",
+            "Jietao Chen",
+            "Kui Jia",
+            "Guiliang Liu"
+        ],
+        "summary": "Developing robotic controllers for multi-stage manipulation requires both efficient learning and precise, reactive motion execution. Existing neural motion planners rely on imitating costly trajectory datasets from offline solvers, while model-free reinforcement learning methods are sample-intensive and struggle to meet tight position and orientation tolerances across sequential stages. To address these limitations, we propose Neural Motion Generator (NMG), which trains one closed-loop policy per robot from scratch using only the robot's kinematic model to reach ordered sequences of joint-space and gripper goals without demonstrations. To construct feasible training tasks without an external planner, NMG reverses task generation by mapping bounded joint-space random walks through forward kinematics and discarding the paths, ensuring that every goal sequence is solvable with zero action labels. NMG then optimizes an active-goal Transformer via full-horizon pathwise analytic policy gradients (APG) across closed-loop rollouts, keeping per-step compute constant regardless of sequence length and satisfying strict multi-goal tolerances where PPO achieves less than 1% success under the same training budget. Evaluated zero-shot on unseen requests in our multi-arm benchmark (NMG-Bench) across 6- and 7-DoF arms, NMG exceeds 98% free-space arrival at 0.30 ms per control step, runs several times faster per query than GPU trajectory optimization, generalizes to longer unseen sequences, and recovers online from large joint disturbances. On multi-stage manipulation tasks, NMG matches trajectory optimization and differential inverse kinematics on 7-DoF pick-and-place and outperforms both on the non-redundant 6-DoF arm.",
+        "published": "2026-12-11T13:37:28+00:00",
+        "url": "https://arxiv.org/pdf/2612.18506v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18494v1",
+        "title": "Last-Iterate Central Limit Theorems for Stochastic Extragradient with Variable Stepsize Scaling in Bilinear Saddle-Point Optimization",
+        "authors": [
+            "Xiangjun Zhuang",
+            "Yuze Han",
+            "Jianxin Yin"
+        ],
+        "summary": "Minimax optimization provides a general framework for problems involving two groups of variables with opposing objectives. Even bilinear interaction between these variables can generate rotational dynamics. This can prevent standard stochastic algorithms from converging in the last-iterate sense. Stochastic extragradient with different stepsize scales for the exploration and update steps can address this issue and achieve last-iterate convergence. Existing results, however, mainly provide mean-squared error bounds and do not characterize the distribution of the last iterate.\n  As a first step toward a distributional understanding of the last iterate, we focus on the most basic setting of unconstrained bilinear interaction. In the absence of constraints, this problem is more naturally formulated as a saddle-point problem than as a nested minimax problem. We establish last-iterate central limit theorems for stochastic extragradient with variable stepsize scaling and reveal the block-diagonal structure of the asymptotic covariance. To address the rotational dynamics, we introduce a complex-valued representation of the iterates and analyze the resulting covariance and pseudo-covariance. This representation distinguishes the scale and rotational effects and helps identify the form of the asymptotic covariance.",
+        "published": "2026-12-11T13:29:45+00:00",
+        "url": "https://arxiv.org/pdf/2612.18494v1",
+        "tags": [
+            "optimization"
+        ]
+    },
+    {
+        "id": "http://arxiv.org/abs/2612.18451v1",
+        "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
+        "authors": [
+            "Bedionita Soro",
+            "Aoxuan Silvia Zhang",
+            "Bruno Andreis",
+            "Boris Knyazev",
+            "Song Chong",
+            "Sung Ju Hwang"
+        ],
+        "summary": "Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-conditioned low-rank adapters, while heuristic model expansion methods rely on rigid, architecture-specific transformations. We propose Config2Weights, a generative initialization framework that learns from a collection of pretrained LLM weights to initialize new architectures conditioned on their architectural configuration, together with a task embedding when task information is available. Config2Weights comprises two complementary variants: a direct configuration-to-weight mapping, and a conditional latent flow that operates in the latent space of a pretrained conditional variational autoencoder over model weights. We evaluate Config2Weights on LoRA adapters and full-model weights in both in-distribution and out-of-distribution settings, including unseen architectures and configurations. On held-out Llama models, adapters generated by Config2Weights improve final HellaSwag accuracy over random initialization by up to 12.35 points. On full models, Config2Weights improves early pre-training over random initialization and remains competitive with existing weight-expansion methods. Against learned weight generators, it reaches 115.8--131.0 GPT-2 test perplexity versus 454.3--552.2 for LoGAH in our settings, generates functional policies for eight unseen robotic-policy architectures without fine-tuning, and exceeds Drag-and-Drop LLMs on held-out ARC-Challenge by more than 9 points with a single shared generator.",
+        "published": "2026-12-11T12:50:09+00:00",
+        "url": "https://arxiv.org/pdf/2612.18451v1",
+        "tags": [
+            "generalization"
+        ]
+    }
+]
